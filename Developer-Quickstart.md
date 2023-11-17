@@ -1,6 +1,6 @@
 # Using Phobos
 
-The basic installation process and usage is described in [[Installing Phobos]].
+The basic installation process and usage is described in [[Installation]].
 
 # Compiling
 
