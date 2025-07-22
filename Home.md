@@ -28,5 +28,3 @@ Phobos is distributed under the GNU LGPL Licence.
  - If you are a developer and want to start contributing to Phobos, see the [[Developer Quickstart]]
  - For more information about where Phobos can be used and with which front-end, check the [[Front-ends]]
  - Finally, check the [[Roadmap]] section for information about our next development plans, but also, if you want to understand some of our design choices and plans, check the [`doc`](https://github.com/cea-hpc/phobos/tree/master/doc) directory in the source tree, which contains various documentation on the configuration format and design.
-
-## Contact
