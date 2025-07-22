@@ -61,7 +61,7 @@ To install Phobos and its requirements, there are two ways, depending on the pla
 
 ## CentOS 8
 
-Using the Ocean repository mentioned above ([`https://ocean.eupex.eu`](https://ocean.eupex.eu)), you can download the Phobos RPM, then your package manager of choice.
+Using the Ocean repository mentioned above ([`https://ocean.eupex.eu`](https://ocean.eupex.eu)), you can download the Phobos RPM, then use your package manager of choice.
 For instance, with `yum`:
 ```
 yum localinstall phobos-*
@@ -86,4 +86,4 @@ By default, the created database will have the name `phobos`. To change this, us
 sudo -u postgres phobos_db setup_db -s -d "<other database name>"
 ```
 
-When all of this is done, you are ready to [use Phobos](First-Steps) !
+When all of this is done, you are ready to do your [[First Steps]] with Phobos!
