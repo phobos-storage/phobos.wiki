@@ -73,7 +73,7 @@ First, make sure the postgres user will have access to the local scripts and run
 ```bash
 find . -type d -exec chmod a+rx {} \;
 find .  -exec chmod a+r {} \;
-sudo systemctl postgresql start
+sudo systemctl start postgresql
 ```
 
 Phobos tests use a PostgreSQL database configured with a name defined in the `tests/phobos.conf` file (currently, `phobos_test`), a user named `phobos` with `phobos` as a password. This configuration can be manually done or automatically done by invoking the following line (after the project has been successfully compiled):
