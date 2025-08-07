@@ -69,7 +69,7 @@ $ make
 
 ## Setting up the database
 
-First, make sure the postgres user will have access to the local scripts and runtime modules, and that posgres is running:
+First, make sure the postgres user will have access to the local scripts and runtime modules, and that the postgresql service is running:
 ```bash
 find . -type d -exec chmod a+rx {} \;
 find .  -exec chmod a+r {} \;
