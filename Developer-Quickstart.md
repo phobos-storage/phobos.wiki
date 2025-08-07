@@ -69,19 +69,20 @@ $ make
 
 ## Setting up the database
 
+First, make sure the postgres user will have access to the local scripts and runtime modules, and that posgres is running:
+```bash
+find . -type d -exec chmod a+rx {} \;
+find .  -exec chmod a+r {} \;
+sudo systemctl postgresql start
+```
+
 Phobos tests use a PostgreSQL database configured with a name defined in the `tests/phobos.conf` file (currently, `phobos_test`), a user named `phobos` with `phobos` as a password. This configuration can be manually done or automatically done by invoking the following line (after the project has been successfully compiled):
 
 ```bash
-$ phobos_conf=tests/phobos.conf                                                   
-$ test_db="$(grep "dbname" "$phobos_conf" | awk -F 'dbname=' '{print $2}' | cut -d ' ' -f1)"
-$ sudo -u postgres ./scripts/phobos_db_local setup_db -s -d "$test_db" -p phobos
+phobos_conf=tests/phobos.conf                                                   
+test_db="$(grep "dbname" "$phobos_conf" | awk -F 'dbname=' '{print $2}' | cut -d ' ' -f1)"
+sudo -u postgres ./scripts/phobos_db_local setup_db -s -d "$test_db" -p phobos
 ```
-
-Depending on your umask, you may have to make some files readable and executable for the `postgres` user first:
-
-```bash
-chmod a+rx ./scripts/phobos_db{,_local}
-``` 
 
 > **Note :**
 > For production use, manual experimentation or the integration test script `acceptance.sh`, the database name, user and password can be set to arbitrary values (either manually or via `phobos_db_local`, see `./scripts/phobos_db_local setup_db -h`). In this case, you can export the following environment variable:
